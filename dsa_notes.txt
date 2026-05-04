@@ -1,0 +1,13 @@
+### Binary Search
+Binary search works on sorted arrays.
+Time Complexity: O(log n)
+
+### Linear Search
+Linear search checks each element one by one.
+Time Complexity: O(n)
+
+### Stack
+Stack follows LIFO (Last In First Out).
+
+### Queue
+Queue follows FIFO (First In First Out).
